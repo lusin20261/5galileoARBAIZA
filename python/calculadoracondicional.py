@@ -11,6 +11,7 @@ while True:
     print("4.División")
     print("5.potencia")
     print("6.radicación")
+    print("7.salir") 
     print("--------------------------------")
 
     opción=input("elige una opcioń")
@@ -59,8 +60,8 @@ while True:
    
     elif opción =="7":         
   
-    print("¡Gracias por usar la calculadora!")
-    break
+        print("¡Gracias por usar la calculadora!")
+        break
 
 else:
     print("opción incorrenta.Intenta nuevamente")
