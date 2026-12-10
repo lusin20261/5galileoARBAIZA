@@ -56,10 +56,17 @@ while True:
         num2 = input("Ingresa el segundo número")
         num2 = int(num2)
         print("el resultado de la radicación es:",num1**(1/num2))    
+   
+    elif opción =="7":         
+  
+    print("¡Gracias por usar la calculadora!")
+    break
 
-    else:
-        print("Opción incorrecta.Intenta nuevamente.")
+else:
+    print("opción incorrenta.Intenta nuevamente")
 
-    print("==========================") 
-    print("¡Hasta pronto!")
-    print("==========================")        
+
+print("=================================") 
+print("¡Hasta pronto!")
+print("==================================")
+
